@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c36">
+  <meta name="description" content="Portal institucional de la República Treal de Facundia: información nacional, moneda, conversor, instituciones y solicitudes.">
+  <title>República Treal de Facundia | Portal oficial</title>
+  <style>
+    :root{--navy:#101c36;--navy2:#172747;--red:#a92334;--gold:#d8b15e;--cream:#f6f2e9;--paper:#fffdf8;--ink:#1c2638;--muted:#667085;--line:#e7e1d5;--green:#276749;--shadow:0 16px 48px rgba(16,28,54,.12);--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(16,28,54,.97);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(216,177,94,.35)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:220px}.seal{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}.brand strong{display:block;font-family:Georgia,serif;font-size:16px;letter-spacing:.04em}.brand small{display:block;color:#d9dce4;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.navlinks a{font-size:13px;text-decoration:none;color:#edf0f6;opacity:.9}.navlinks a:hover{color:var(--gold)}.menu-btn{display:none;border:1px solid #53617b;background:transparent;color:#fff;border-radius:10px;padding:8px 11px}.hero{background:radial-gradient(circle at 85% 20%,rgba(216,177,94,.2),transparent 30%),linear-gradient(120deg,#101c36,#1b2c4d 70%,#2b1d2c);color:#fff;padding:84px 0 74px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;inset:auto -12% -230px auto;width:550px;height:550px;border:1px solid rgba(216,177,94,.25);border-radius:50%;box-shadow:0 0 0 35px rgba(216,177,94,.035),0 0 0 80px rgba(216,177,94,.025)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.2em;font-weight:800}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,5.6vw,68px);line-height:1.02;max-width:760px;margin:18px 0}.hero p{color:#e2e7f0;max-width:620px;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid transparent;text-decoration:none;font-weight:750;font-size:14px;cursor:pointer;transition:.2s}.btn.gold{background:var(--gold);color:#18233a}.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}.btn.navy{background:var(--navy);color:#fff}.btn.red{background:var(--red);color:#fff}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.hero-art{background:rgba(255,255,255,.07);border:1px solid rgba(216,177,94,.38);border-radius:28px;padding:18px;box-shadow:0 24px 70px rgba(0,0,0,.2);transform:rotate(1deg)}.hero-art img{width:100%;height:330px;object-fit:cover;object-position:center 25%;border-radius:16px;display:block}.art-caption{padding:14px 5px 2px;color:#e8e4db;text-align:center;font-family:Georgia,serif;letter-spacing:.04em}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-30px;position:relative;z-index:3}.stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.stat strong{display:block;font-family:Georgia,serif;font-size:26px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.section{padding:76px 0}.section.white{background:var(--paper)}.section.dark{background:var(--navy);color:#fff}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.section-head h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,43px);line-height:1.08;margin:8px 0}.section-head p{max-width:580px;color:var(--muted);margin:0}.dark .section-head p{color:#c6cedb}.kicker{color:var(--red);font-weight:850;font-size:11px;letter-spacing:.18em;text-transform:uppercase}.dark .kicker{color:var(--gold)}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 6px 22px rgba(25,36,55,.045)}.dark .card{background:#172747;border-color:#34415a;color:#fff}.card h3{margin:0 0 9px;font-family:Georgia,serif;font-size:22px}.card p{margin:0;color:var(--muted)}.dark .card p{color:#c6cedb}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#f2e8d2;color:#6e5016;font-size:21px;margin-bottom:14px}.fact-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px}.fact{padding:15px 0;border-bottom:1px solid var(--line)}.fact small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.fact strong{font-size:17px}.flag-card{display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;align-items:center}.flag-photo{width:100%;max-height:430px;object-fit:cover;object-position:center 30%;border-radius:18px;border:6px solid #fff;box-shadow:var(--shadow)}.note{padding:18px 20px;background:#fff6e2;border-left:4px solid var(--gold);border-radius:12px;color:#58451b}.dark .note{background:#2a3550;color:#f5e8c8}.split-note{display:grid;grid-template-columns:1fr 1fr;gap:16px}.split-note .card{border-top:4px solid var(--gold)}.split-note .card:nth-child(2){border-top-color:var(--red)}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px;background:#fff}.data-table{width:100%;border-collapse:collapse;min-width:520px}.data-table th,.data-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:14px}.data-table th{background:#f2ede3;color:#4e5360;text-transform:uppercase;letter-spacing:.08em;font-size:11px}.data-table tr:last-child td{border-bottom:0}.converter{background:linear-gradient(135deg,#fff,#f8f2e5);border:1px solid #e8dcc3;border-radius:24px;padding:28px;box-shadow:var(--shadow)}.convert-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:end}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;color:#596273;font-weight:800}.field input,.field select,.field textarea{width:100%;border:1px solid #d7dbe2;border-radius:11px;padding:12px 13px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#9c7a36;box-shadow:0 0 0 3px rgba(216,177,94,.2)}.field textarea{min-height:105px;resize:vertical}.swap{width:42px;height:42px;border-radius:50%;border:1px solid #d4c39f;background:#fff;color:#6d541d;cursor:pointer;font-size:20px}.result{margin-top:16px;padding:16px 18px;border-radius:13px;background:var(--navy);color:#fff}.result strong{font-size:26px;color:var(--gold)}.mini{font-size:12px;color:var(--muted)}.form-shell{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.span2{grid-column:1/-1}.form-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:18px}.status{margin-top:14px;padding:13px 15px;border-radius:12px;background:#e8f4ec;color:#22583b;display:none}.status.show{display:block}.legal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.law{border:1px solid var(--line);border-radius:14px;background:#fff;padding:17px}.law summary{cursor:pointer;font-weight:800;color:var(--navy)}.law p{margin:10px 0 0;color:var(--muted);font-size:14px}.pill{display:inline-block;padding:5px 10px;border-radius:99px;background:#f2e8d2;color:#755817;font-size:11px;font-weight:850;letter-spacing:.06em;text-transform:uppercase}.services-intro{max-width:750px}.service-card{display:flex;flex-direction:column;min-height:260px}.service-card .btn{margin-top:auto;align-self:flex-start}.footer{background:#0b1428;color:#d7deea;padding:46px 0 26px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}.footer h3{font-family:Georgia,serif;color:#fff}.footer a{color:#e8c977;text-decoration:none}.footer small{color:#9ba6b8}.footer-bottom{border-top:1px solid #2d3850;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.callout{border:1px solid rgba(216,177,94,.45);background:rgba(216,177,94,.08);border-radius:15px;padding:18px;color:inherit}.muted{color:var(--muted)}.anchor-link{color:var(--red);font-weight:800;text-decoration:none}.badge-dark{background:#263653;color:#e8c977}.top-link{font-size:12px;color:var(--gold);text-decoration:none}.legal-foot{font-size:12px;color:#7a8495;margin-top:24px}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr .8fr;gap:24px}.navlinks{gap:11px}.navlinks a{font-size:12px}.stats{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.wrap{width:min(100% - 28px,560px)}.nav{min-height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:16px 22px 22px;box-shadow:0 18px 25px rgba(0,0,0,.2);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.navlinks a{font-size:14px;padding:5px 0}.hero{padding:58px 0 65px}.hero-grid{grid-template-columns:1fr}.hero-art{max-width:420px;margin:auto}.hero-art img{height:300px}.stats{margin-top:-22px}.stat{padding:16px}.stat strong{font-size:23px}.section{padding:58px 0}.section-head{display:block}.section-head p{margin-top:12px}.grid.two,.grid.three,.grid.four,.flag-card,.split-note,.legal-grid,.footer-grid{grid-template-columns:1fr}.fact-list{grid-template-columns:1fr}.convert-grid{grid-template-columns:1fr}.swap{justify-self:center;transform:rotate(90deg)}.form-grid{grid-template-columns:1fr}.span2{grid-column:auto}.form-shell,.converter{padding:20px}.footer-grid{gap:12px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Inicio de Facundia"><span class="seal">★</span><span><strong>REPÚBLICA TREAL</strong><small>DE FACUNDIA · PORTAL NACIONAL</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#pais">El país</a><a href="#instituciones">Instituciones</a><a href="#economia">Economía</a><a href="#leyes">Leyes</a><a href="#servicios">Solicitudes</a><a href="conversor-treales.html">Conversor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Portal institucional · Husia / Hu-ziam</div>
+          <h1>República Treal<br>de Facundia</h1>
+          <p>Bienvenido al portal nacional de Facundia. Consulta la identidad del país, sus instituciones, el sistema económico, la legislación y los servicios de solicitud.</p>
+          <div class="hero-actions"><a class="btn gold" href="#pais">Conocer Facundia <span>→</span></a><a class="btn ghost" href="conversor-treales.html">Abrir conversor de Treales</a></div>
+          <p class="eyebrow" style="margin-top:26px">«Gloria a Facundia» · 30 de agosto</p>
+        </div>
+        <div class="hero-art"><img src="assets/bandera-facundia.png" alt="Bandera de Facundia, azul y roja, con estrella dorada y águila bicéfala coronada"><div class="art-caption">Emblema Treal de Facundia</div></div>
+      </div>
+    </section>
+
+    <div class="wrap stats" aria-label="Datos destacados">
+      <div class="stat"><strong>Husia</strong><span>Capital · Hu-ziam</span></div>
+      <div class="stat"><strong>729 m²</strong><span>Superficie nacional</span></div>
+      <div class="stat"><strong>50</strong><span>Población autorizada</span></div>
+      <div class="stat"><strong>10 T = 1 €</strong><span>Cambio oficial establecido</span></div>
+    </div>
+
+    <section class="section" id="pais">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">Identidad nacional</div><h2>Conoce Facundia</h2></div><p>Los datos de identidad, geografía y símbolos recogidos en el dossier nacional.</p></div>
+        <div class="grid two">
+          <article class="card">
+            <div class="icon">⌂</div><h3>Datos del país</h3>
+            <div class="fact-list">
+              <div class="fact"><small>Nombre oficial</small><strong>República Treal de Facundia</strong></div>
+              <div class="fact"><small>Capital</small><strong>Husia · Hu-ziam</strong></div>
+              <div class="fact"><small>Gentilicio</small><strong>Facundés / Facundesa</strong></div>
+              <div class="fact"><small>Idiomas oficiales</small><strong>Español y facundio</strong></div>
+              <div class="fact"><small>Día nacional</small><strong>30 de agosto</strong></div>
+              <div class="fact"><small>Lema</small><strong>«Gloria a Facundia»</strong></div>
+              <div class="fact"><small>Países fronterizos</small><strong>Mundo de los Niños y Alqvirdia</strong></div>
+              <div class="fact"><small>Himno nacional</small><strong>«Española cañí»</strong></div>
+            </div>
+          </article>
+          <article class="card flag-card">
+            <div><img class="flag-photo" src="assets/bandera-facundia.png" alt="Representación de la bandera nacional de Facundia"><span class="pill">Símbolo nacional</span></div>
+            <div><h3>Emblema Treal de Facundia</h3><p>La bandera nacional combina azul y rojo, una estrella dorada y un águila bicéfala negra coronada. El escudo incorpora detalles rojos, dorados y blancos.</p><p style="margin-top:14px">Colores oficiales recogidos: azul, rojo, dorado/amarillo, negro y blanco.</p><p class="mini" style="margin-top:14px">La imagen muestra la bandera representada en la placa institucional de la Sede Central.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white" id="instituciones">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">Estado y organización</div><h2>Instituciones nacionales</h2></div><p>Organismos, responsables y datos de organización institucional incluidos en la documentación oficial del país.</p></div>
+        <div class="grid three">
+          <article class="card"><div class="icon">♛</div><h3>Jefatura del Estado</h3><p><b>Rey: Facundo Juan I.</b><br>El rey comparte la dirección del Gobierno central con el líder del partido ganador, según los datos nacionales establecidos.</p></article>
+          <article class="card"><div class="icon">🏦</div><h3>Banco de Facundia</h3><p><b>BDF</b><br>Banco nacional. Su presidente es el rey.</p></article>
+          <article class="card"><div class="icon">⚖</div><h3>Tribunal Supremo</h3><p>Máximo órgano judicial indicado en la organización nacional. Presidido por <b>Facundo</b>.</p></article>
+          <article class="card"><div class="icon">◈</div><h3>Hacienda Nacional</h3><p><b>HF</b><br>Organismo oficial encargado de la administración tributaria y fiscal de Facundia.</p></article>
+          <article class="card"><div class="icon">✦</div><h3>Policía de Facundia</h3><p><b>CPF — Cuerpo de Policía de Facundia</b><br>Responsable / presidente / comandante: <b>Magbiel</b>.</p></article>
+          <article class="card"><div class="icon">🛡</div><h3>Cuerpo Militar</h3><p><b>CMF — Cuerpo Militar de Facundia</b><br>General: <b>Facundo</b>.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Organización Babuina Unida</h3><p><b>OBU</b><br>Organización incluida en la estructura nacional.</p></article>
+          <article class="card"><div class="icon">🗳</div><h3>Partidos políticos</h3><p><b>PF — Partido Facundés</b>, líder Facundo Morán.<br><b>Votolibertis</b>, líder Gabriel Morán.</p></article>
+          <article class="card"><div class="icon">🌐</div><h3>UCF</h3><p>La Unión Capitalista de Facundia es una coalición internacional, no un partido local. Consulta sus miembros en la sección internacional.</p></article>
+        </div>
+        <div class="callout" style="margin-top:22px"><b>Nota sobre la organización constitucional:</b> la documentación nacional también recoge un modelo monárquico con Gobierno central compartido y sin Parlamento, mientras que la Constitución describe una república presidencialista con Asamblea Nacional y Presidencia electa por cuatro años. Ambas formulaciones se muestran en este portal como contenidos oficiales del dossier, sin ocultar la diferencia entre ellas.</div>
+        <div class="split-note" style="margin-top:18px">
+          <article class="card"><span class="pill">Datos nacionales</span><h3 style="margin-top:12px">Organización monárquica</h3><p>Monarquía con nombre oficial de República Treal; rey Facundo Juan I; Gobierno central compartido con el líder del partido ganador; sin Parlamento; elecciones cada dos años.</p></article>
+          <article class="card"><span class="pill">Constitución</span><h3 style="margin-top:12px">Organización presidencialista</h3><p>República presidencialista; Asamblea Nacional; Presidencia elegida por sufragio popular durante cuatro años, con un máximo de dos mandatos consecutivos; división de poderes.</p></article>
+        </div>
+        <div style="margin-top:24px"><div class="kicker">Coalición internacional</div><h3 style="font-family:Georgia,serif;font-size:25px;margin:8px 0">UCF — Unión Capitalista de Facundia</h3><p class="muted">Fundada el 3 de octubre de 2026 por la República Treal de Facundia y Chyna Capitalista. Cuenta con seis miembros y una presidencia compartida por Facundia y Chyna Capitalista.</p><div class="grid three" style="margin-top:15px"><div class="card"><b>Países fundadores</b><p>República Treal de Facundia<br>Chyna Capitalista</p></div><div class="card"><b>Otros miembros</b><p>Chyna Comunista<br>Mejyco</p></div><div class="card"><b>Otros miembros</b><p>Almendria<br>Hispanea</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="economia">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">Economía nacional</div><h2>El Treal y las finanzas</h2></div><p>La moneda nacional es el Treal. El cambio oficial establecido para el sistema económico es fijo.</p></div>
+        <div class="grid two">
+          <div class="card"><div class="icon">◉</div><h3>Moneda nacional</h3><p>El Treal se representa con el símbolo <b>T</b>.</p><div style="font-family:Georgia,serif;font-size:38px;color:var(--navy);margin:18px 0 3px">T 1.000</div><p class="mini">Ejemplo de cantidad expresada en Treales</p><div class="fact"><small>Tipo de cambio</small><strong>10 T = 1 €</strong></div><div class="fact"><small>Salario mínimo</small><strong>12.500 T · 1.250 €</strong></div><div class="fact"><small>Banco nacional</small><strong>Banco de Facundia (BDF)</strong></div><a href="conversor-treales.html" class="btn navy" style="margin-top:18px">Ir al conversor completo →</a></div>
+          <div class="converter"><div class="kicker">Conversión rápida</div><h3 style="font-family:Georgia,serif;font-size:25px;margin:8px 0 20px">Calcula tu cambio</h3><div class="convert-grid"><div class="field"><label for="quickAmount">Cantidad</label><input id="quickAmount" type="number" min="0" step="0.01" value="1000"></div><button class="swap" type="button" aria-label="Cambiar sentido" id="quickSwap">⇄</button><div class="field"><label for="quickUnit">Convertir desde</label><select id="quickUnit"><option value="T">Treales (T)</option><option value="EUR">Euros (€)</option></select></div></div><div class="result"><div class="mini" style="color:#c8d0dd">Resultado</div><strong id="quickResult">100,00 €</strong><div id="quickExplain" class="mini" style="color:#c8d0dd">1.000 T ÷ 10 = 100 €</div></div><p class="mini" style="margin-top:14px">Tipo de cambio fijo configurado: 10 Treales por cada euro.</p></div>
+        </div>
+        <div style="margin-top:32px"><div class="section-head"><div><div class="kicker">Hacienda Nacional de Facundia</div><h2 style="font-size:32px">Sistema fiscal</h2></div><p>Impuestos y tipos registrados en el dossier nacional.</p></div>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>Impuesto</th><th>Tipo</th><th>Condición</th></tr></thead><tbody>
+            <tr><td>Impuesto sobre salarios</td><td>Progresivo, desde el 10 %</td><td>Mínimo exento: 12.500 T. El 10 % se aplica a la parte que exceda esa cantidad.</td></tr>
+            <tr><td>IVA general</td><td>15 %</td><td>Tipo general</td></tr><tr><td>IVA de productos esenciales</td><td>0 %</td><td>Productos esenciales</td></tr><tr><td>Impuesto de sociedades</td><td>15 %</td><td>Beneficios empresariales</td></tr><tr><td>Impuesto anual sobre propiedades</td><td>1 %</td><td>Valor de la propiedad</td></tr><tr><td>Impuesto de importación</td><td>10 %</td><td>Importaciones</td></tr><tr><td>Impuesto anual sobre vehículos</td><td>1 %</td><td>Vehículos</td></tr><tr><td>Impuesto sobre artículos de lujo</td><td>15 %</td><td>Artículos de lujo</td></tr><tr><td>Impuesto sobre herencias</td><td>0 %</td><td>Sin gravamen</td></tr>
+          </tbody></table></div>
+          <h3 style="font-family:Georgia,serif;margin:26px 0 12px">Tramos oficiales del impuesto sobre salarios</h3>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>Tramo de salario</th><th>Tipo marginal</th></tr></thead><tbody><tr><td>Hasta 12.500 T</td><td>0 % · mínimo exento</td></tr><tr><td>12.500–15.000 T</td><td>10 %</td></tr><tr><td>15.001–20.000 T</td><td>12 %</td></tr><tr><td>20.001–30.000 T</td><td>15 %</td></tr><tr><td>30.001–45.000 T</td><td>18 %</td></tr><tr><td>45.001–65.000 T</td><td>22 %</td></tr><tr><td>65.001–100.000 T</td><td>25 %</td></tr><tr><td>Más de 100.000 T</td><td>30 %</td></tr></tbody></table></div>
+          <p class="mini" style="margin-top:10px">Los tramos se aplican progresivamente: cada porcentaje grava solo la parte de salario correspondiente a ese tramo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white" id="leyes">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">Marco jurídico oficial</div><h2>Constitución, códigos y leyes</h2></div><p>Resumen de los 17 libros de la Constitución y las Leyes Fundamentales del Estado, con las materias principales de cada uno.</p></div>
+        <div class="legal-grid">
+          <details class="law" open><summary>Prólogo · Principios rectores</summary><p>Dignidad humana, libertad, igualdad ante la ley, solidaridad, soberanía popular, separación de poderes, pluralismo, transparencia y protección del entorno natural.</p></details>
+          <details class="law"><summary>Libro I · Constitución Nacional (arts. 1–26)</summary><p>Forma del Estado, derechos fundamentales, libertades, deberes cívicos, poderes públicos, Asamblea Nacional, Presidencia, elecciones y reforma constitucional.</p></details>
+          <details class="law"><summary>Libro II · Código Penal (arts. 27–38)</summary><p>Principios de legalidad y culpabilidad; delitos contra las personas, patrimonio y economía; corrupción; penas proporcionales, reparación y reinserción.</p></details>
+          <details class="law"><summary>Libro III · Código Civil</summary><p>Personalidad y capacidad jurídica, familia, matrimonio, filiación, adopción, tutela, propiedad, contratos, responsabilidad por daños y sucesiones.</p></details>
+          <details class="law"><summary>Libro IV · Circulación y Seguridad Vial</summary><p>Deber de diligencia, señales y prioridades; velocidades orientativas, sistemas de retención, prohibición de conducir bajo alcohol o drogas y protección de usuarios vulnerables.</p></details>
+          <details class="law"><summary>Libro V · Código Laboral</summary><p>Trabajo digno, jornada ordinaria de referencia de hasta 40 horas semanales, salario mínimo, al menos 30 días naturales de vacaciones retribuidas, libertad sindical y negociación colectiva.</p></details>
+          <details class="law"><summary>Libro VI · Código Económico y Financiero</summary><p>Economía mixta, competencia leal, protección social, tributación por ley, presupuesto auditado, moneda propia, autoridad monetaria y deuda sostenible.</p></details>
+          <details class="law"><summary>Libro VII · Ley de Defensa</summary><p>Fuerzas Armadas profesionales, voluntarias y no partidistas; subordinación al poder civil constitucional y protección de soberanía e integridad territorial.</p></details>
+          <details class="law"><summary>Libro VIII · Código Electoral</summary><p>Elecciones libres y transparentes, autoridad electoral independiente, partidos, financiación, propaganda, prohibición de coacción y recursos electorales.</p></details>
+          <details class="law"><summary>Libro IX · Código Educativo</summary><p>Educación como derecho universal; enseñanza obligatoria de referencia entre 6 y 16 años; educación inclusiva, formación profesional y aprendizaje permanente.</p></details>
+          <details class="law"><summary>Libro X · Código Sanitario y de Protección Social</summary><p>Protección de la salud, servicios esenciales, prevención, confidencialidad, consentimiento informado y seguridad social ante enfermedad, desempleo, discapacidad, vejez y dependencia.</p></details>
+          <details class="law"><summary>Libro XI · Código Administrativo</summary><p>Legalidad, eficacia e imparcialidad administrativa; acceso a expedientes, conflictos de intereses, contratación pública íntegra y responsabilidad de cargos públicos.</p></details>
+          <details class="law"><summary>Libro XII · Código Ambiental y Animal</summary><p>Medioambiente sano, prevención, reparación del daño, evaluación ambiental, protección frente al maltrato animal y conservación de la biodiversidad.</p></details>
+          <details class="law"><summary>Libro XIII · Código Digital y Tecnológico</summary><p>Privacidad digital, protección de datos, seguridad de comunicaciones, decisiones automatizadas revisables y supervisión de la inteligencia artificial pública.</p></details>
+          <details class="law"><summary>Libro XIV · Sistema Judicial y Garantías</summary><p>Independencia judicial, imparcialidad, asistencia jurídica gratuita cuando proceda, protección de víctimas y testigos y resoluciones motivadas.</p></details>
+          <details class="law"><summary>Libro XV · Organismos Independientes</summary><p>Defensoría del Pueblo, Contraloría General, Autoridad Electoral y Autoridad de Protección de Datos, con autonomía funcional y rendición de cuentas.</p></details>
+          <details class="law"><summary>Libro XVI · Régimen de Infracciones y Sanciones Administrativas</summary><p>Legalidad sancionadora, presunción de inocencia, audiencia, prueba, resolución motivada, proporcionalidad y derecho a recurrir.</p></details>
+          <details class="law"><summary>Libro XVII · Disposiciones Finales y Transitorias (arts. 118–123)</summary><p>Adecuación de leyes, implantación gradual de instituciones, calendario, presupuesto, desarrollo normativo, control constitucional y publicación oficial.</p></details>
+          <details class="law"><summary>Anexo I · Régimen general de infracciones y penas</summary><p>Escalas de infracciones leves, graves y muy graves; garantías del procedimiento, reparación, reincidencia, sanciones administrativas y orientaciones de penas penales (arts. 124–159 del documento con anexo).</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="servicios">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">Servicios al ciudadano</div><h2>Trámites y solicitudes</h2></div><p>Accede a los formularios del portal para preparar una solicitud de documentación, cambio de moneda o productos.</p></div>
+        <div class="grid three">
+          <article class="card service-card"><div class="icon">▣</div><span class="pill">Documentación</span><h3>Pasaporte / D.F.I.</h3><p>Solicitud de expedición o renovación de pasaporte o D.F.I. El formulario permite preparar los datos básicos de la petición.</p><a class="btn navy" href="#solicitud-documento">Solicitar documento →</a></article>
+          <article class="card service-card"><div class="icon">⇄</div><span class="pill">Banco de Facundia</span><h3>Cambio de moneda</h3><p>Prepara una solicitud de cambio entre Treales y euros con el tipo de conversión de 10 T por cada euro.</p><a class="btn navy" href="#solicitud-cambio">Solicitar cambio →</a></article>
+          <article class="card service-card"><div class="icon">▤</div><span class="pill">Catálogo y comercio</span><h3>Productos</h3><p>Solicita información o disponibilidad de productos y artículos vinculados a Facundia.</p><a class="btn navy" href="#solicitud-productos">Consultar productos →</a></article>
+        </div>
+        <div class="callout" style="margin-top:22px"><b>Funcionamiento de esta versión:</b> los formularios son una demostración web. No envían datos a ningún organismo ni realizan pagos o expediciones. Para activar solicitudes reales habrá que conectar el portal con un sistema de recepción seguro.</div>
+
+        <div class="grid two" style="margin-top:28px">
+          <div class="form-shell" id="solicitud-documento"><div class="kicker">Trámite 01</div><h3 style="font-family:Georgia,serif;font-size:27px;margin:6px 0 18px;color:var(--navy)">Solicitar pasaporte / D.F.I.</h3>
+            <form id="passportForm"><div class="form-grid">
+              <div class="field"><label for="docType">Documento solicitado</label><select id="docType" required><option value="">Selecciona una opción</option><option>Pasaporte</option><option>D.F.I.</option><option>Renovación de pasaporte</option><option>Renovación de D.F.I.</option></select></div>
+              <div class="field"><label for="docName">Nombre completo</label><input id="docName" required autocomplete="name" placeholder="Nombre y apellidos"></div>
+              <div class="field"><label for="docBirth">Fecha de nacimiento</label><input id="docBirth" type="date" required></div>
+              <div class="field"><label for="docEmail">Correo electrónico</label><input id="docEmail" type="email" required autocomplete="email" placeholder="correo@ejemplo.com"></div>
+              <div class="field span2"><label for="docAddress">Dirección</label><input id="docAddress" required autocomplete="street-address" placeholder="Dirección de residencia"></div>
+              <div class="field span2"><label for="docReason">Observaciones</label><textarea id="docReason" placeholder="Indica si se trata de primera expedición, renovación u otra circunstancia"></textarea></div>
+            </div><div class="form-actions"><button class="btn red" type="submit">Preparar solicitud</button><span class="mini">No introduzcas datos reales en esta versión de prueba.</span></div><div class="status" id="docStatus" role="status" aria-live="polite"></div></form>
+          </div>
+          <div class="form-shell" id="solicitud-cambio"><div class="kicker">Trámite 02</div><h3 style="font-family:Georgia,serif;font-size:27px;margin:6px 0 18px;color:var(--navy)">Solicitar cambio de moneda</h3>
+            <form id="exchangeForm"><div class="form-grid">
+              <div class="field"><label for="exchangeName">Nombre completo</label><input id="exchangeName" required placeholder="Nombre y apellidos"></div>
+              <div class="field"><label for="exchangeEmail">Correo electrónico</label><input id="exchangeEmail" type="email" required placeholder="correo@ejemplo.com"></div>
+              <div class="field"><label for="exchangeAmount">Cantidad</label><input id="exchangeAmount" type="number" min="0.01" step="0.01" required value="100"></div>
+              <div class="field"><label for="exchangeDirection">Operación</label><select id="exchangeDirection"><option value="T-EUR">Entregar Treales y recibir euros</option><option value="EUR-T">Entregar euros y recibir Treales</option></select></div>
+              <div class="field span2"><label for="exchangeResult">Importe calculado</label><input id="exchangeResult" readonly value="10,00 €"></div>
+            </div><div class="form-actions"><button class="btn red" type="submit">Preparar solicitud</button><a href="conversor-treales.html" class="top-link">Abrir conversor completo ↗</a></div><div class="status" id="exchangeStatus" role="status" aria-live="polite"></div></form>
+          </div>
+          <div class="form-shell" id="solicitud-productos"><div class="kicker">Trámite 03</div><h3 style="font-family:Georgia,serif;font-size:27px;margin:6px 0 18px;color:var(--navy)">Solicitud de productos</h3>
+            <form id="productForm"><div class="form-grid">
+              <div class="field"><label for="productName">Nombre completo</label><input id="productName" required placeholder="Nombre y apellidos"></div>
+              <div class="field"><label for="productEmail">Correo electrónico</label><input id="productEmail" type="email" required placeholder="correo@ejemplo.com"></div>
+              <div class="field"><label for="productCategory">Categoría</label><select id="productCategory"><option>Artículos oficiales</option><option>Monedas y artículos numismáticos</option><option>Publicaciones y documentos</option><option>Otros productos</option></select></div>
+              <div class="field"><label for="productQty">Cantidad aproximada</label><input id="productQty" type="number" min="1" value="1"></div>
+              <div class="field span2"><label for="productDescription">Producto o información solicitada</label><textarea id="productDescription" required placeholder="Describe el producto o consulta"></textarea></div>
+            </div><div class="form-actions"><button class="btn red" type="submit">Enviar consulta de prueba</button></div><div class="status" id="productStatus" role="status" aria-live="polite"></div></form>
+          </div>
+          <div class="form-shell"><div class="kicker">Accesos rápidos</div><h3 style="font-family:Georgia,serif;font-size:27px;margin:6px 0 16px;color:var(--navy)">Herramientas del portal</h3><div class="card" style="background:#f7f2e8;box-shadow:none;margin-bottom:14px"><h3>Conversor de Treales</h3><p>Convierte Treales a euros y euros a Treales con el cambio 10 T = 1 €.</p><a class="anchor-link" href="conversor-treales.html">Abrir conversor independiente →</a></div><div class="card" style="background:#f7f2e8;box-shadow:none"><h3>Información económica</h3><p>Consulta moneda, salario mínimo, Banco de Facundia e impuestos nacionales.</p><a class="anchor-link" href="#economia">Ver economía nacional →</a></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><div class="footer-grid"><div><h3>República Treal de Facundia</h3><p>Portal nacional · Husia (Hu-ziam)</p><p>«Gloria a Facundia»</p></div><div><h3>Navegación</h3><p><a href="#pais">Identidad nacional</a></p><p><a href="#instituciones">Instituciones</a></p><p><a href="#economia">Economía y moneda</a></p><p><a href="#leyes">Constitución y leyes</a></p></div><div><h3>Servicios</h3><p><a href="#solicitud-documento">Pasaporte / D.F.I.</a></p><p><a href="#solicitud-cambio">Cambio de moneda</a></p><p><a href="#solicitud-productos">Productos</a></p><p><a href="conversor-treales.html">Conversor de Treales</a></p></div></div><div class="footer-bottom"><small>© República Treal de Facundia · Sitio web de presentación</small><small>Versión demostrativa · Formularios sin envío de datos</small></div></div></footer>
+
+  <script>
+    const RATE = 10;
+    const euroFmt = new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'});
+    const trealFmt = new Intl.NumberFormat('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
+    function convert(amount, from){return from==='T'?amount/RATE:amount*RATE;}
+    function updateQuick(){const amount=Math.max(0,Number(document.getElementById('quickAmount').value)||0);const from=document.getElementById('quickUnit').value;const value=convert(amount,from);document.getElementById('quickResult').textContent=from==='T'?euroFmt.format(value):trealFmt.format(value)+' T';document.getElementById('quickExplain').textContent=from==='T'?`${trealFmt.format(amount)} T ÷ 10 = ${euroFmt.format(value)}`:`${euroFmt.format(amount)} × 10 = ${trealFmt.format(value)} T`;}
+    ['quickAmount','quickUnit'].forEach(id=>document.getElementById(id).addEventListener('input',updateQuick));
+    document.getElementById('quickSwap').addEventListener('click',()=>{const s=document.getElementById('quickUnit');s.value=s.value==='T'?'EUR':'T';updateQuick();});updateQuick();
+    const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    function showStatus(id,msg){const el=document.getElementById(id);el.textContent=msg;el.classList.add('show');}
+    document.getElementById('passportForm').addEventListener('submit',e=>{e.preventDefault();const ref='FAC-DOC-'+Date.now().toString().slice(-7);showStatus('docStatus',`Solicitud de demostración preparada (${ref}). No se ha enviado ni guardado ningún dato. En el portal real, este trámite se remitiría a la oficina de documentación.`);});
+    const exAmount=document.getElementById('exchangeAmount'),exDir=document.getElementById('exchangeDirection'),exResult=document.getElementById('exchangeResult');function updateExchange(){const a=Math.max(0,Number(exAmount.value)||0);exResult.value=exDir.value==='T-EUR'?euroFmt.format(a/RATE):trealFmt.format(a*RATE)+' T';}exAmount.addEventListener('input',updateExchange);exDir.addEventListener('change',updateExchange);updateExchange();
+    document.getElementById('exchangeForm').addEventListener('submit',e=>{e.preventDefault();showStatus('exchangeStatus',`Solicitud de cambio preparada. Importe estimado: ${exResult.value}. Cambio aplicado: 10 T = 1 €. Es una simulación: no se ha realizado ninguna operación bancaria.`);});
+    document.getElementById('productForm').addEventListener('submit',e=>{e.preventDefault();const ref='FAC-PROD-'+Date.now().toString().slice(-7);showStatus('productStatus',`Consulta de demostración preparada (${ref}). No se ha enviado al comercio ni se ha confirmado disponibilidad o precio.`);});
+  </script>
+</body>
+</html>
